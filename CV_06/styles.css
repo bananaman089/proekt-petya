@@ -1,0 +1,78 @@
+/* Общ CSS */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background-color: #f9f9fb;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+header, main, footer {
+  max-width: 960px;
+  margin: 0 auto 20px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* 1. Подредба */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0 0;
+}
+
+/* 2. Кутиев модел */
+nav a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #10ebf8;
+  color: #111111;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 3. Точен селектор */
+nav a[href="#projects"] {
+  background-color: #503782;
+  color: #ffffff;
+}
+
+/* 4. Посочване и фокус */
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a:focus-visible {
+  outline: 2px solid #503782;
+  outline-offset: 3px;
+}
+
+/* Допълнително оформление на секциите */
+section {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+/* 5. Тесен екран */
+@media (max-width: 680px) {
+  nav ul {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
